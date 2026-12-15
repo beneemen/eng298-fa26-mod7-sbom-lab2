@@ -2,7 +2,7 @@
 
 Review and record:
 Total number of packages detected,
-2102 vulnerability matches
+1892
 Number of vulnerabilities by severity (Critical, High, Medium, Low),
 by severity: 178 critical, 1280 high, 1063 medium, 125 low, 973 negligible (2209 unknown)
 
